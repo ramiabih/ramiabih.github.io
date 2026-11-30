@@ -6,445 +6,424 @@
     <title>Wishlist - Rami Abi Habib</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="wishlist-styles.css">
-    <script>
-        // Image loading handler
-        document.addEventListener('DOMContentLoaded', function() {
-            const images = document.querySelectorAll('.product-image img');
-
-            images.forEach(img => {
-                const container = img.parentElement;
-                container.classList.add('loading');
-
-                img.addEventListener('load', function() {
-                    container.classList.remove('loading');
-                });
-
-                img.addEventListener('error', function() {
-                    container.classList.remove('loading');
-                    // Use a minimal fallback
-                    this.style.display = 'none';
-                    const placeholder = document.createElement('div');
-                    placeholder.style.cssText = 'width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: #999; font-size: 12px; text-align: center; padding: 20px;';
-                    placeholder.textContent = 'Image unavailable';
-                    container.appendChild(placeholder);
-                });
-            });
-        });
-    </script>
 </head>
 <body>
     <header class="wishlist-header">
         <div class="header-content">
             <a href="index.html" class="back-link">← Back</a>
             <h1>Wishlist</h1>
-            <p>Well-designed products I'm eyeing</p>
+            <p>Well-designed things I'm eyeing.</p>
+            <nav class="category-nav"><a href="#tech">Tech</a> · <a href="#workspace">Workspace</a> · <a href="#audio-music">Audio &amp; Music</a> · <a href="#lighting">Lighting</a> · <a href="#bedroom">Bedroom</a> · <a href="#home">Home</a> · <a href="#kitchen">Kitchen</a> · <a href="#grooming-scent">Grooming &amp; Scent</a> · <a href="#style">Style</a> · <a href="#vehicles">Vehicles</a></nav>
         </div>
     </header>
 
     <main class="wishlist-main">
-        <div class="products-grid">
-            <!-- Tech -->
-            <div class="product-card">
-                <a href="https://www.apple.com/shop/buy-mac/apple-studio-display" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/01-studio-display.jpg" alt="Studio Display" loading="lazy">
-                    </div>
+        <section class="wishlist-section" id="tech">
+            <h2>Tech <span class="count">8</span></h2>
+            <div class="products-grid">
+                <a class="product-card" href="https://www.apple.com/iphone/" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/iphone-air.png" alt="Apple iPhone Air" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Apple · Tech</p>
-                        <h3 class="product-name">Studio Display</h3>
-                        <p class="product-price">$1,599</p>
-                    </div>
-                </a>
-            </div>
-
-            <div class="product-card">
-                <a href="https://www.apple.com/iphone/" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/02-iphone-air.png" alt="iPhone Air" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <p class="product-brand">Apple · Tech</p>
+                        <p class="product-brand">Apple</p>
                         <h3 class="product-name">iPhone Air</h3>
                         <p class="product-price">$999</p>
                     </div>
                 </a>
-            </div>
-
-            <div class="product-card">
-                <a href="https://store.steampowered.com/steamdeck" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/05-steam-deck.jpg" alt="Steam Deck" loading="lazy">
-                    </div>
+                <a class="product-card" href="https://www.apple.com/shop/buy-airpods/airpods-max-2/midnight" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/airpods-max.jpg" alt="Apple AirPods Max 2" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Valve · Tech</p>
-                        <h3 class="product-name">Steam Deck</h3>
+                        <p class="product-brand">Apple</p>
+                        <h3 class="product-name">AirPods Max 2</h3>
                         <p class="product-price">$549</p>
                     </div>
                 </a>
-            </div>
-
-            <div class="product-card">
-                <a href="https://modretro.com/products/chromatic-tetris-bundle" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/06-chromatic-tetris-bundle.png" alt="Chromatic Tetris Bundle" loading="lazy">
-                    </div>
+                <a class="product-card" href="https://electronics.sony.com/audio/headphones/headband/p/wh1000xm6-b" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/sony-wh-1000xm6.webp" alt="Sony WH-1000XM6 Headphones" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">ModRetro · Tech</p>
-                        <h3 class="product-name">Chromatic Tetris Bundle</h3>
-                        <p class="product-price">$229</p>
+                        <p class="product-brand">Sony</p>
+                        <h3 class="product-name">WH-1000XM6 Headphones</h3>
+                        <p class="product-price">$459</p>
                     </div>
                 </a>
-            </div>
-
-            <!-- Cameras -->
-            <div class="product-card">
-                <a href="https://www.sigmaphoto.com/sigma-fp" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/07-sigma-fp.jpg" alt="Sigma fp" loading="lazy">
-                    </div>
+                <a class="product-card" href="https://www.meta.com/ai-glasses/ray-ban-meta-gen-3-wayfarer-matte-black-clear/" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/ray-ban-meta.jpg" alt="Ray-Ban × Meta Ray-Ban Meta Wayfarer (Gen 3)" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Sigma · Cameras</p>
+                        <p class="product-brand">Ray-Ban × Meta</p>
+                        <h3 class="product-name">Ray-Ban Meta Wayfarer (Gen 3)</h3>
+                        <p class="product-price">$449</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://ouraring.com/store/rings/oura-ring-5" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/oura-ring.png" alt="Oura Oura Ring 5" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Oura</p>
+                        <h3 class="product-name">Oura Ring 5</h3>
+                        <p class="product-price">$399</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.samsung.com/us/lifestyle-tvs/the-frame/55-inch-the-frame-qled-4k-tv-ls03he-sku-qn55ls03hefxza/" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/samsung-the-frame-55.png" alt="Samsung The Frame 55&quot;" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Samsung</p>
+                        <h3 class="product-name">The Frame 55&quot;</h3>
+                        <p class="product-price">$1,199</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.hisense-usa.com/product-page/hisense-55-ur8-series-rgb-miniled-google-tv-55ur8sg" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/hisense-55-tv.jpg" alt="Hisense 55&quot; UR8 RGB Mini-LED 4K TV" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Hisense</p>
+                        <h3 class="product-name">55&quot; UR8 RGB Mini-LED 4K TV</h3>
+                        <p class="product-price">$1,299</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.sigmaphoto.com/sigma-fp" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/sigma-fp.png" alt="Sigma fp" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Sigma</p>
                         <h3 class="product-name">fp</h3>
                         <p class="product-price">$2,199</p>
                     </div>
                 </a>
             </div>
-
-            <!-- Workspace -->
-            <div class="product-card">
-                <a href="https://www.apple.com/mac-mini/" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/10-mac-mini.jpg" alt="Mac mini" loading="lazy">
-                    </div>
+        </section>
+        <section class="wishlist-section" id="workspace">
+            <h2>Workspace <span class="count">3</span></h2>
+            <div class="products-grid">
+                <a class="product-card" href="https://www.apple.com/mac-mini/" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/mac-mini.jpg" alt="Apple Mac mini" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Apple · Tech</p>
+                        <p class="product-brand">Apple</p>
                         <h3 class="product-name">Mac mini</h3>
                         <p class="product-price">$599</p>
                     </div>
                 </a>
-            </div>
-
-            <div class="product-card">
-                <a href="https://www.ugreen.com/products/ugreen-nexode-power-bank-20000mah-130w" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/12-nexode-power-bank.png" alt="Nexode Power Bank" loading="lazy">
-                    </div>
+                <a class="product-card" href="https://nuphy.com/products/air96-v2" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/nuphy-air96-v2.jpg" alt="NuPhy Air96 V2 Keyboard" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Ugreen · Workspace</p>
-                        <h3 class="product-name">Nexode Power Bank</h3>
+                        <p class="product-brand">NuPhy</p>
+                        <h3 class="product-name">Air96 V2 Keyboard</h3>
+                        <p class="product-price">$140</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.ugreen.com/products/ugreen-nexode-power-bank-20000mah-130w" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/nexode-power-bank.png" alt="Ugreen Nexode Power Bank 20,000mAh" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Ugreen</p>
+                        <h3 class="product-name">Nexode Power Bank 20,000mAh</h3>
                         <p class="product-price">$99</p>
                     </div>
                 </a>
             </div>
-
-            <!-- Vehicles -->
-            <div class="product-card">
-                <a href="https://www.porsche.com/usa/models/911/911-turbo-models/911-turbo-s/" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/15-porsche-911.jpg" alt="Porsche 911 Turbo S" loading="lazy">
-                    </div>
+        </section>
+        <section class="wishlist-section" id="audio-music">
+            <h2>Audio &amp; Music <span class="count">5</span></h2>
+            <div class="products-grid">
+                <a class="product-card" href="https://www.richersounds.com/technics-sl-1200mk7-silver/" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/sl-1200mk7.jpg" alt="Technics SL-1200MK7" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Porsche · Vehicles</p>
-                        <h3 class="product-name">911 Turbo S</h3>
-                        <p class="product-price">$270,000</p>
+                        <p class="product-brand">Technics</p>
+                        <h3 class="product-name">SL-1200MK7</h3>
+                        <p class="product-price">£899</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.pioneerdj.com/en/product/controller/ddj-flx10/black/overview/" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/ddj-flx10.png" alt="Pioneer DJ DDJ-FLX10" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Pioneer DJ</p>
+                        <h3 class="product-name">DDJ-FLX10</h3>
+                        <p class="product-price">$1,299</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.amazon.com/Klipsch-Heritage-Inspired-Powered-Speakers/dp/B0BBWJLYR7" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/klipsch-fives.webp" alt="Klipsch The Fives Powered Speakers" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Klipsch</p>
+                        <h3 class="product-name">The Fives Powered Speakers</h3>
+                        <p class="product-price">$499</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.roland.com/global/products/juno-d8/" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/juno-d8.jpg" alt="Roland Juno-D8" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Roland</p>
+                        <h3 class="product-name">Juno-D8</h3>
+                        <p class="product-price">$1,099</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.amazon.com/dp/B08ZHL6S8J" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/otamatone.jpg" alt="Maywa Denki Otamatone" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Maywa Denki</p>
+                        <h3 class="product-name">Otamatone</h3>
+                        <p class="product-price">$35</p>
                     </div>
                 </a>
             </div>
-
-            <!-- Coffee -->
-            <div class="product-card">
-                <a href="https://fellowproducts.com/products/stagg-ekg-electric-pour-over-kettle" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/16-stagg-ekg-electric-kettle.png" alt="Stagg EKG Electric Kettle" loading="lazy">
-                    </div>
+        </section>
+        <section class="wishlist-section" id="lighting">
+            <h2>Lighting <span class="count">4</span></h2>
+            <div class="products-grid">
+                <a class="product-card" href="https://www.paulcocksedgestudio.com/shop/p/shade-light-kdshncs34-h8kxr" target="_blank" rel="noopener">
+                    <div class="product-image photo"><img src="wishlist-images/paul-cocksedge-shade-lamp.webp" alt="Paul Cocksedge Shade" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Fellow · Coffee</p>
-                        <h3 class="product-name">Stagg EKG Electric Kettle</h3>
-                        <p class="product-price">$200</p>
+                        <p class="product-brand">Paul Cocksedge</p>
+                        <h3 class="product-name">Shade</h3>
+                        <p class="product-price">£824</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://tykapryde.com/" target="_blank" rel="noopener">
+                    <div class="product-image photo"><img src="wishlist-images/sol-study-light.jpg" alt="Tyka Pryde Sol Study Light" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Tyka Pryde</p>
+                        <h3 class="product-name">Sol Study Light</h3>
+                        <p class="product-price">Direct from studio</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.instagram.com/p/DRzPH5OEeT4/" target="_blank" rel="noopener">
+                    <div class="product-image photo"><img src="wishlist-images/mobius-lamp.jpg" alt="DAMONXART Möbius Lamp" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">DAMONXART</p>
+                        <h3 class="product-name">Möbius Lamp</h3>
+                        <p class="product-price">Edition of 500</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://ozarke.com/products/the-one-lamp" target="_blank" rel="noopener">
+                    <div class="product-image photo"><img src="wishlist-images/ozarke-floor-ceiling-lamp.jpg" alt="Ozarke The One Lamp (Floor to Ceiling)" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Ozarke</p>
+                        <h3 class="product-name">The One Lamp (Floor to Ceiling)</h3>
+                        <p class="product-price">$450</p>
                     </div>
                 </a>
             </div>
-
-            <div class="product-card">
-                <a href="https://www.anzacoffee.com/products/anza-concrete-r2" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/36-anza-r2-concrete.jpg" alt="AnZa R2 Concrete" loading="lazy">
-                    </div>
+        </section>
+        <section class="wishlist-section" id="bedroom">
+            <h2>Bedroom <span class="count">5</span></h2>
+            <div class="products-grid">
+                <a class="product-card" href="https://www.eightsleep.com/product/pod-cover/" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/eight-sleep-pod.jpg" alt="Eight Sleep Pod 6" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">AnZa · Coffee</p>
-                        <h3 class="product-name">R2 Concrete</h3>
-                        <p class="product-price">$2,150</p>
+                        <p class="product-brand">Eight Sleep</p>
+                        <h3 class="product-name">Pod 6</h3>
+                        <p class="product-price">$2,899</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.brooklinen.com/products/luxe-core-sheet-set" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/brooklinen-sheets.jpg" alt="Brooklinen Luxe Sateen Sheet Set (Queen)" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Brooklinen</p>
+                        <h3 class="product-name">Luxe Sateen Sheet Set (Queen)</h3>
+                        <p class="product-price">$209</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://buffy.co/products/cloud-tencel-lyocell-comforter" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/buffy-comforter.jpg" alt="Buffy Cloud Comforter (Queen)" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Buffy</p>
+                        <h3 class="product-name">Cloud Comforter (Queen)</h3>
+                        <p class="product-price">$199</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.brooklinen.com/products/marlow-pillow" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/brooklinen-marlow-pillow.jpg" alt="Brooklinen Marlow Pillow" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Brooklinen</p>
+                        <h3 class="product-name">Marlow Pillow</h3>
+                        <p class="product-price">$65</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://cozyearth.com/products/bamboo-down-alternative-pillow" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/bamboo-pillow.jpg" alt="Cozy Earth Bamboo Pillow" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Cozy Earth</p>
+                        <h3 class="product-name">Bamboo Pillow</h3>
+                        <p class="product-price">$138</p>
                     </div>
                 </a>
             </div>
-
-            <!-- Home -->
-            <div class="product-card">
-                <a href="https://www.dyson.com/vacuum-cleaners/cordless/v15/detect" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/17-dyson-v15.jpg" alt="Dyson V15 Detect Absolute" loading="lazy">
-                    </div>
+        </section>
+        <section class="wishlist-section" id="home">
+            <h2>Home <span class="count">1</span></h2>
+            <div class="products-grid">
+                <a class="product-card" href="https://maticrobots.com/" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/matic-robot.jpg" alt="Matic Matic Robot" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Dyson · Home</p>
-                        <h3 class="product-name">V15 Detect Absolute</h3>
-                        <p class="product-price">$749</p>
-                    </div>
-                </a>
-            </div>
-
-            <div class="product-card">
-                <a href="https://origin-made.com/products/candeia-candle-holder-brass" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/18-candeia.jpg" alt="Candeia" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <p class="product-brand">Origin Made · Home</p>
-                        <h3 class="product-name">Candeia</h3>
-                        <p class="product-price">$495</p>
-                    </div>
-                </a>
-            </div>
-
-            <div class="product-card">
-                <a href="https://maticrobots.com/" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/19-matic-robot.jpg" alt="Matic Robot" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <p class="product-brand">Matic · Home</p>
+                        <p class="product-brand">Matic</p>
                         <h3 class="product-name">Matic Robot</h3>
                         <p class="product-price">$1,799</p>
                     </div>
                 </a>
             </div>
-
-            <!-- Books -->
-            <div class="product-card">
-                <a href="https://www.taschen.com/en/limited-editions/architecture-design/66921/ferrari/" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/20-ferrari-book.png" alt="Ferrari" loading="lazy">
-                    </div>
+        </section>
+        <section class="wishlist-section" id="kitchen">
+            <h2>Kitchen <span class="count">5</span></h2>
+            <div class="products-grid">
+                <a class="product-card" href="https://madeincookware.com/products/small-spaces-set/5-piece-stainless" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/made-in-5-piece-set.png" alt="Made In 5-Piece Stainless Clad Set" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Taschen · Books</p>
-                        <h3 class="product-name">Ferrari</h3>
-                        <p class="product-price">$4,000</p>
+                        <p class="product-brand">Made In</p>
+                        <h3 class="product-name">5-Piece Stainless Clad Set</h3>
+                        <p class="product-price">$349</p>
                     </div>
                 </a>
-            </div>
-
-            <!-- Carry -->
-            <div class="product-card">
-                <a href="https://knackbags.com/collections/expandable-backpacks/products/medium-expandable-backpacks-series-2" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/21-medium-expandable-backpack-series-2.jpg" alt="Medium Expandable Backpack" loading="lazy">
-                    </div>
+                <a class="product-card" href="https://www.lecreuset.com/round-dutch-oven/21177US.html" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/le-creuset-dutch-oven.jpg" alt="Le Creuset Signature Round Dutch Oven 5.5 qt" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Knack · Carry</p>
-                        <h3 class="product-name">Medium Expandable Backpack Series 2</h3>
-                        <p class="product-price">$299</p>
+                        <p class="product-brand">Le Creuset</p>
+                        <h3 class="product-name">Signature Round Dutch Oven 5.5 qt</h3>
+                        <p class="product-price">$420</p>
                     </div>
                 </a>
-            </div>
-
-            <!-- Stationery -->
-            <div class="product-card">
-                <a href="https://www.cartier.com/en-gb/home-and-stationery/pens-and-stationery/pens/santos-de-cartier-ballpoint-pen-CROP000380" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/22-santos-de-cartier-ballpoint-pen.jpg" alt="Santos de Cartier Ballpoint Pen" loading="lazy">
-                    </div>
+                <a class="product-card" href="https://www.kitchenprovisions.co.uk/products/yanagiba-knife-shirogami-2-carbon-steel-iron-clad-polished-finish-ittetsu" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/yanagiba-knife.jpg" alt="Ittetsu Yanagiba Knife Shirogami 2" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Cartier · Stationery</p>
-                        <h3 class="product-name">Santos de Cartier Ballpoint Pen</h3>
-                        <p class="product-price">$620</p>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Fashion -->
-            <div class="product-card">
-                <a href="https://www.commonprojects.com/achilles-low-white-1528-0506.html" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/23-common-projects.jpg" alt="Original Achilles Low" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <p class="product-brand">Common Projects · Fashion</p>
-                        <h3 class="product-name">Original Achilles Low</h3>
-                        <p class="product-price">$585</p>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Lighting -->
-            <div class="product-card">
-                <a href="https://www.flos.com/products/ic-lights-t1-low" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/24-ic-lights.jpg" alt="IC Lights T1 Low" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <p class="product-brand">Flos · Home</p>
-                        <h3 class="product-name">IC Lights T1 Low</h3>
-                        <p class="product-price">$615</p>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Kitchen -->
-            <div class="product-card">
-                <a href="https://www.kitchenprovisions.co.uk/products/yanagiba-knife-shirogami-2-carbon-steel-iron-clad-polished-finish-ittetsu?currency=GBP&stkn=c5110df58242&variant=39743536922686" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/25-yanagiba-knife-shirogami-2.jpg" alt="Yanagiba Knife" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <p class="product-brand">Ittetsu · Kitchen</p>
+                        <p class="product-brand">Ittetsu</p>
                         <h3 class="product-name">Yanagiba Knife Shirogami 2</h3>
                         <p class="product-price">£250</p>
                     </div>
                 </a>
-            </div>
-
-            <div class="product-card">
-                <a href="https://flamingoestate.com" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/26-brad-s-parmesan-wheel.png" alt="Brad's Parmesan Wheel" loading="lazy">
-                    </div>
+                <a class="product-card" href="https://www.carawayhome.com/products/food-storage-set" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/glass-containers.jpg" alt="Caraway Glass Food Storage Set" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Flamingo Estate · Kitchen</p>
-                        <h3 class="product-name">Brad's Parmesan Wheel</h3>
-                        <p class="product-price">$300</p>
+                        <p class="product-brand">Caraway</p>
+                        <h3 class="product-name">Glass Food Storage Set</h3>
+                        <p class="product-price">$189</p>
                     </div>
                 </a>
-            </div>
-
-            <!-- Audio -->
-            <div class="product-card">
-                <a href="https://www.sennheiser-hearing.com/en-UK/p/hdb-630/" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/27-sennheiser.jpg" alt="HDB 630" loading="lazy">
-                    </div>
+                <a class="product-card" href="https://kazumicoffee.com/products/kazumi-syphon-coffee-maker-sumo-set" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/syphon-coffee-maker.png" alt="Kazumi Syphon Coffee Maker Set" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Sennheiser · Audio</p>
-                        <h3 class="product-name">HDB 630</h3>
-                        <p class="product-price">£899</p>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Music -->
-            <div class="product-card">
-                <a href="https://www.roland.com/global/products/juno-d8/" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/28-juno-d8.jpg" alt="Juno-D8" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <p class="product-brand">Roland · Music</p>
-                        <h3 class="product-name">Juno-D8</h3>
-                        <p class="product-price">$1,099</p>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Lighting -->
-            <div class="product-card">
-                <a href="https://nuphy.com/products/air96-v2" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/29-nuphy-air96.png" alt="NuPhy Air96 V2" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <p class="product-brand">NuPhy · Tech</p>
-                        <h3 class="product-name">Air96 V2</h3>
-                        <p class="product-price">$140</p>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Tools -->
-            <div class="product-card">
-                <a href="https://www.amazon.com/WORKPRO-W009037A-Household-Carrying-322-Piece/dp/B019MDJMS6" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/30-tool-kit.jpg" alt="Tool Kit" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <p class="product-brand">WORKPRO · Tools</p>
-                        <h3 class="product-name">322-Piece Tool Kit</h3>
-                        <p class="product-price">$149</p>
-                    </div>
-                </a>
-            </div>
-
-            <!-- DJ Equipment -->
-            <div class="product-card">
-                <a href="https://www.pioneerdj.com/en/product/controller/ddj-flx10/black/overview/" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/31-ddj-flx10.png" alt="DDJ-FLX10" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <p class="product-brand">Pioneer DJ · Music</p>
-                        <h3 class="product-name">DDJ-FLX10</h3>
-                        <p class="product-price">$1,299</p>
-                    </div>
-                </a>
-            </div>
-
-            <div class="product-card">
-                <a href="https://www.richersounds.com/technics-sl-1200mk7-silver/" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/32-sl-1200mk7.jpg" alt="Technics SL-1200MK7" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <p class="product-brand">Technics · Music</p>
-                        <h3 class="product-name">SL-1200MK7</h3>
-                        <p class="product-price">£899</p>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Speakers -->
-            <div class="product-card">
-                <a href="https://www.amazon.com/Klipsch-Heritage-Inspired-Powered-Speakers/dp/B0BBWJLYR7" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/33-klipsch-fives.jpg" alt="Klipsch The Fives" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <p class="product-brand">Klipsch · Audio</p>
-                        <h3 class="product-name">The Fives Heritage Powered Speakers</h3>
-                        <p class="product-price">$499</p>
-                    </div>
-                </a>
-            </div>
-
-            <!-- Coffee Maker -->
-            <div class="product-card">
-                <a href="https://kazumicoffee.com/products/kazumi-syphon-coffee-maker-sumo-set" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/34-syphon-coffee-maker-set.png" alt="Kazumi Syphon Coffee Maker" loading="lazy">
-                    </div>
-                    <div class="product-info">
-                        <p class="product-brand">Kazumi · Coffee</p>
+                        <p class="product-brand">Kazumi</p>
                         <h3 class="product-name">Syphon Coffee Maker Set</h3>
                         <p class="product-price">$189</p>
                     </div>
                 </a>
             </div>
-
-            <div class="product-card">
-                <a href="https://fellowproducts.com/products/carter-everywhere-mug" target="_blank">
-                    <div class="product-image">
-                        <img src="wishlist-images/35-carter-everywhere-mug.png" alt="Carter Everywhere Mug" loading="lazy">
-                    </div>
+        </section>
+        <section class="wishlist-section" id="grooming-scent">
+            <h2>Grooming &amp; Scent <span class="count">6</span></h2>
+            <div class="products-grid">
+                <a class="product-card" href="https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/tom-ford-oud-wood.png" alt="Tom Ford Oud Wood" loading="lazy"></div>
                     <div class="product-info">
-                        <p class="product-brand">Fellow · Coffee</p>
-                        <h3 class="product-name">Carter Everywhere Mug</h3>
-                        <p class="product-price">$35</p>
+                        <p class="product-brand">Tom Ford</p>
+                        <h3 class="product-name">Oud Wood</h3>
+                        <p class="product-price">$300</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.penhaligons.com/us/en/categories/fragrances/gents/the-blazing-mister-sam-000000000065173422" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/penhaligons-mr-sam.png" alt="Penhaligon&#x27;s The Blazing Mister Sam" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Penhaligon&#x27;s</p>
+                        <h3 class="product-name">The Blazing Mister Sam</h3>
+                        <p class="product-price">$350</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://us.diptyqueparis.com/en-us/products/baies-berries-giant-candle-xm26verygt" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/diptyque-giant-candle.jpg" alt="Diptyque Baies Giant Candle" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Diptyque</p>
+                        <h3 class="product-name">Baies Giant Candle</h3>
+                        <p class="product-price">$1,100</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.aesop.com/us/p/skin/shaving/moroccan-neroli-shaving-serum/" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/aesop-shaving-serum.png" alt="Aesop Moroccan Neroli Shaving Serum" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Aesop</p>
+                        <h3 class="product-name">Moroccan Neroli Shaving Serum</h3>
+                        <p class="product-price">$45</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.trysuri.com/products/suri-pro-2-sonic-toothbrush-uv-c-led-case" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/suri-toothbrush.png" alt="SURI Pro 2.0 Toothbrush" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">SURI</p>
+                        <h3 class="product-name">Pro 2.0 Toothbrush</h3>
+                        <p class="product-price">$105</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://store.waterpik.com/products/wp-660" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/waterpik.jpg" alt="Waterpik Aquarius Water Flosser" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Waterpik</p>
+                        <h3 class="product-name">Aquarius Water Flosser</h3>
+                        <p class="product-price">$99</p>
                     </div>
                 </a>
             </div>
-
-        </div>
+        </section>
+        <section class="wishlist-section" id="style">
+            <h2>Style <span class="count">5</span></h2>
+            <div class="products-grid">
+                <a class="product-card" href="https://www.garrettleight.com/products/hampton-sun" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/garrett-leight-sunglasses.jpg" alt="Garrett Leight Hampton Sun" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Garrett Leight</p>
+                        <h3 class="product-name">Hampton Sun</h3>
+                        <p class="product-price">$455</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://kith.com/products/cp1528-0506" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/common-projects-achilles.jpg" alt="Common Projects Original Achilles Low" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Common Projects</p>
+                        <h3 class="product-name">Original Achilles Low</h3>
+                        <p class="product-price">$550</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.quince.com/men/cashmere/cashmere-hoodie?color=black" target="_blank" rel="noopener">
+                    <div class="product-image photo"><img src="wishlist-images/quince-cashmere-hoodie.jpg" alt="Quince Mongolian Cashmere Hoodie" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Quince</p>
+                        <h3 class="product-name">Mongolian Cashmere Hoodie</h3>
+                        <p class="product-price">$100</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.cartier.com/en-gb/home-and-stationery/pens-and-stationery/pens/santos-de-cartier-ballpoint-pen-CROP000380" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/cartier-santos-pen.jpg" alt="Cartier Santos de Cartier Ballpoint Pen" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Cartier</p>
+                        <h3 class="product-name">Santos de Cartier Ballpoint Pen</h3>
+                        <p class="product-price">$620</p>
+                    </div>
+                </a>
+                <a class="product-card" href="https://www.uniqlo.com/us/en/special-feature/gift/gift-card" target="_blank" rel="noopener">
+                    <div class="product-image photo"><img src="wishlist-images/uniqlo-gift-card.jpg" alt="Uniqlo Gift Card" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Uniqlo</p>
+                        <h3 class="product-name">Gift Card</h3>
+                        <p class="product-price">Any amount</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section class="wishlist-section" id="vehicles">
+            <h2>Vehicles <span class="count">1</span></h2>
+            <div class="products-grid">
+                <a class="product-card" href="https://www.porsche.com/usa/models/911/911-turbo-models/911-turbo-s/" target="_blank" rel="noopener">
+                    <div class="product-image"><img src="wishlist-images/porsche-911-turbo-s.png" alt="Porsche 911 Turbo S" loading="lazy"></div>
+                    <div class="product-info">
+                        <p class="product-brand">Porsche</p>
+                        <h3 class="product-name">911 Turbo S</h3>
+                        <p class="product-price">$270,300</p>
+                    </div>
+                </a>
+            </div>
+        </section>
     </main>
 
     <footer>
         <p><a href="index.html">← Back to home</a></p>
     </footer>
+    <script>
+        document.querySelectorAll('.product-image img').forEach(function (img) {
+            img.addEventListener('error', function () {
+                img.parentElement.classList.add('missing');
+                img.remove();
+            });
+        });
+    </script>
 </body>
 </html>
-
