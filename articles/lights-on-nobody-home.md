@@ -4,15 +4,15 @@ I don't really feel like I'm speaking to someone unless I'm reading something th
 
 When you speak to someone, you're not home anymore. You're out in the world, outside of your mind. But when you read, you are at home. You can hear these words in your mind. You read these words with your inside voice.
 
-Hello! It's good to see you. 
+Hello! It's good to see you.
 
 You become self-aware of it the longer it goes, and suddenly you feel more present.
 
-We have such a habit, when living life and interacting through our ears and mouths, to not realize we're out. Our minds are off, our feelings are on, but we can't speak to ourselves and others at the same time. 
+When we're living life, interacting through our ears and mouths, we have a habit of not realizing we're out. Our minds are off, our feelings are on, but we can't speak to ourselves and others at the same time. 
 
 What makes it worse is that you need time to commute back. So even if you are alone after a long day, it takes a while to get back through the door and process it all.
 
-There is probably something about introverts vs extroverts here, but if I were to make a bet, I think that's all a bunch of baloney.
+There's probably something here about introverts vs. extroverts, but if I had to bet, that's all a bunch of baloney.
 
 This whole idea that some people get energized by social interaction and others by being alone? That's just not true. I've always struggled with that question. People ask it all the time, and a lot of them assume I'm an extrovert. 
 
@@ -27,7 +27,7 @@ Then, when I'm alone and asking myself the same question, especially when I'm fe
 
 Maybe I am an extrovert, and the reason for my low energy, sadness, and frustrations is that I'm not socializing enough. I've spent too much time with myself, and I should do something about it! Let me go meet up with someone I haven't seen in a while, and give my inner world the company it so craves. Besides, they probably would welcome it too.
 
-I'll go ahead and text someone, not too energetically though because people don't like that. Maybe a nice walk, a lunch, or a really casual chill on the couch. 
+I'll text someone. Not too energetically, though; people don't like that. Maybe a nice walk, a lunch, or a really casual chill on the couch. 
 
 "What's new?" they ask. 
 
@@ -39,7 +39,7 @@ My mind has had a million thoughts, twists, and decisions since I last saw them.
 
 AH! There it is! Sweet company. 
 
-The energizing feeling of socializing. I am truly an extrovert. Now I am not alone. But, why does my mind feel like it's in another room? Somewhere in the house but just not on the couch. Surely I can't be the only person that has these two sides? 
+The energizing feeling of socializing. I am truly an extrovert. Now I am not alone. But, why does my mind feel like it's in another room? Somewhere in the house but just not on the couch. Surely I can't be the only person who has these two sides? 
 
 There's the side of me that's talking to that person, making small talk. The one that's a startup founder, that cooks, that lives in the world.
 
